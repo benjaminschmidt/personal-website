@@ -13,4 +13,4 @@ dependencies = [
 ]
 
 [tool.uv]
-exclude-newer = "13 days"
+exclude-newer = "6 days"

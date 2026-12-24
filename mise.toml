@@ -2,7 +2,7 @@
 uv = "0.13.13"
 
 [settings]
-minimum_release_age = "13d"
+minimum_release_age = "6d"
 lockfile = true
 python.uv_venv_auto = "source"
 
