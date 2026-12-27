@@ -5,6 +5,11 @@ on:
     types: [ edited, published ]
   workflow_dispatch:
 
+# Runs share one persistent container builder, so they must not overlap.
+concurrency:
+  group: build
+  cancel-in-progress: false
+
 jobs:
   build-container:
     runs-on: ubuntu-latest
@@ -23,6 +28,8 @@ jobs:
         with:
           endpoint: tcp://dind-pod:2375
           driver-opts: network=host
+          name: personal-website
+          keep-state: true
       - name: Login to gitea container registry
         uses: docker/login-action@v4.8.0
         with:

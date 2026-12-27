@@ -10,8 +10,12 @@ __pycache__
 /static/
 
 /.forgejo/
+/.git
 /docs/
 /.env.template
 /.gitignore
+/mise.local.toml
+/mise.lock
+/mise.toml
 /postgres.yaml
 /renovate.json
